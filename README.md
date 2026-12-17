@@ -67,7 +67,7 @@
 | 项目 / Feature | 详情 / Details |
 | :--- | :--- |
 | **角色 / Character** | **海洋混混 / The Seapunk** — 初始生命 `76` HP · 初始能量 `3` <img src="./assets/icons/energy_orb.png" width="16" align="absmiddle" /> · 初始遗物 **海藻腮囊 / Algae Sac** <img src="./assets/icons/algae_sac.png" width="18" align="absmiddle" /> |
-| **专属卡池 / Card Pool** | **104 张卡牌 / 104 Cards**（4 基础 Basic · 1 衍生海藻 Token · 24 普通 Common · 41 罕见 Uncommon · 27 稀有 Rare · 2 先古 Ancient · 5 多人专属 Multiplayer） |
+| **专属卡池 / Card Pool** | **105 张卡牌 / 105 Cards**（4 基础 Basic · 1 衍生海藻 Token · 24 普通 Common · 42 罕见 Uncommon · 27 稀有 Rare · 2 先古 Ancient · 5 多人专属 Multiplayer） |
 | **专属遗物 / Relics** | **9 件 / 9 Relics**（海藻腮囊、深渊腮囊、二手打气筒、贝壳护腕、生锈鱼钩、码头铁靴、深海王冠、活藻礁石、黑心账本） |
 | **专属药水 / Potions** | **3 瓶 / 3 Potions**（汽水瓶 / Soda Bottle、催泪海泡 / Tear Bubble、赖账酒 / Welch Wine） |
 | **自定义状态 / Powers** | **35 种**自定义状态与能力（Custom Powers & Debuffs） |
@@ -131,7 +131,7 @@
 
 ---
 
-## 🃏 部分卡牌预览 / Card Previews (V24.3)
+## 🃏 部分卡牌预览 / Card Previews (V24.4)
 
 <table>
 <tbody>
@@ -139,7 +139,7 @@
   <td align="center" width="25%"><img src="./assets/cards/R5.png" width="200" alt="可回收垃圾？ / Recyclable Trash?" /><br><b>可回收垃圾？</b><br><sub>裹泡循环核心 / Encase Engine</sub></td>
   <td align="center" width="25%"><img src="./assets/cards/R6.png" width="200" alt="现在，我生气了！ / Now I'm Mad!" /><br><b>现在，我生气了！</b><br><sub>激怒体系核心 / Fury Engine</sub></td>
   <td align="center" width="25%"><img src="./assets/cards/C23.png" width="200" alt="踏浪步 / Wave Step" /><br><b>踏浪步</b><br><sub>暗流防御联动 / Undercurrent Defense</sub></td>
-  <td align="center" width="25%"><img src="./assets/cards/R26.png" width="200" alt="汪洋大吐息 / Ocean Exhale" /><br><b>汪洋大吐息</b><br><sub>高利贷 X 费终结 / Usury X-Cost Finisher</sub></td>
+  <td align="center" width="25%"><img src="./assets/cards/U42.png" width="200" alt="翻账本 / Flip the Ledger" /><br><b>翻账本</b><br><sub>高利贷定向检索 / Usury Tutor</sub></td>
 </tr>
 </tbody>
 </table>
@@ -147,6 +147,12 @@
 ---
 
 ## 📋 更新记录 / Changelog
+
+### `v0.1.1` (V24.4)
+- **修复抽牌堆/弃牌堆角标不同步 Bug**：修复往牌堆生成《海藻》后未触发飞牌预览导致牌堆角落数字角标偏少（例如抽牌堆实际 5 张、角标显示 3 张）的问题。
+- **高利贷过牌与定向检索补强**：
+  - 新增罕见技能牌 **`翻账本` / Flip the Ledger**（`1(0)` 费【赊账】，升级获得【保留】）：单窗口合并检索抽牌堆与弃牌堆中 `1` 张其他【赊账】或【高利贷】相关牌加入手牌（排除同名卡防自循环），全卡池增至 `105` 张；
+  - **`我抽死你！` / Slap You Senseless!** 调整为 `14(18)` 点伤害，透支时额外造成 `4(6)` 点伤害并**抽 `1` 张牌**，补齐高利贷第一幕白卡过牌。
 
 ### `v0.1.0` (V24.3)
 - 完整实装 **海洋混混 / The Seapunk** 角色、104 张卡牌、9 件遗物、3 瓶药水、35 种状态/能力及中英双语本地化。
