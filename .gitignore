@@ -1,0 +1,17 @@
+# Release-only showcase repository — keep all source code, builds, and archives out of Git history
+*.dll
+*.pdb
+*.pck
+*.zip
+*.rar
+*.7z
+*.cs
+*.csproj
+*.sln
+bin/
+obj/
+dist/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db

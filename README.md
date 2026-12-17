@@ -1,0 +1,165 @@
+<div align="center">
+
+<img src="./assets/icons/seapunk_avatar.png" width="96" alt="The Seapunk / 海洋混混" />
+
+# 海洋混混 · The Seapunk
+
+**《杀戮尖塔 2》原创可玩角色模组 / Playable Character Mod for Slay the Spire 2**
+
+[![Latest Release](https://img.shields.io/github/v/release/fastbit-ljb/SlayTheSpire2-Seapunk?label=Download&color=1f9d8b)](https://github.com/fastbit-ljb/SlayTheSpire2-Seapunk/releases/latest)
+[![STS2 Version](https://img.shields.io/badge/STS2-%3E%3D%200.114.0%20(Tested%200.115.0)-2b6cb0)](#安装方法--installation)
+[![Dependency](https://img.shields.io/badge/Requires-STS2--RitsuLib%20%3E%3D%200.6.22-d97706)](#安装方法--installation)
+[![Languages](https://img.shields.io/badge/Lang-简体中文%20%7C%20English-4f46e5)](#角色与内容总览--overview)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-b91c1c)](./LICENSE.txt)
+
+<p>
+  <a href="#安装方法--installation">📥 下载与安装 / Install</a> ·
+  <a href="#核心机制--core-mechanics">⚓ 核心机制 / Mechanics</a> ·
+  <a href="#部分卡牌预览--card-previews">🃏 卡牌预览 / Previews</a> ·
+  <a href="#版权与使用声明--license--notice">⚖️ 版权声明 / License</a>
+</p>
+
+</div>
+
+---
+
+> **来自暗港底层的海草小霸王。** 用气泡护体爆裂，靠飞踹、暗流与高利贷掀翻尖塔。  
+> **A rowdy seaweed bully from the bottom of the Underdocks.** Shields up with bursting Bubbles, and tears through the Spire with flying kicks, Undercurrents, and Usury.
+
+> **闭源发布说明 / Distribution Notice:**  
+> 本仓库为**发布主页与安装包分发仓库**，不包含模组源代码。请前往 [**Releases**](https://github.com/fastbit-ljb/SlayTheSpire2-Seapunk/releases/latest) 下载编译好的安装包。  
+> This repository hosts the showcase page and compiled releases only (closed-source). Download the playable package from [**Releases**](https://github.com/fastbit-ljb/SlayTheSpire2-Seapunk/releases/latest).
+
+---
+
+## 📥 安装方法 / Installation
+
+### 前置要求 / Requirements
+- **Slay the Spire 2**: `>= 0.114.0`（已在 `v0.115.0` 实测通过 / tested on `v0.115.0`）
+- **STS2-RitsuLib**: `>= 0.6.22`
+
+### 安装步骤（中文）
+1. 前往 [**Releases**](https://github.com/fastbit-ljb/SlayTheSpire2-Seapunk/releases/latest) 下载最新的 `Seapunk_Release.zip`。
+2. 确保你的游戏 `mods` 目录中已安装前置库 **STS2-RitsuLib（>= 0.6.22）**。
+3. 解压 `Seapunk_Release.zip`，将里面的 **`Seapunk`** 文件夹整体放入游戏目录下的 `mods` 文件夹中，目录结构如下：
+   ```text
+   <Slay the Spire 2>/
+   └── mods/
+       ├── STS2-RitsuLib/
+       └── Seapunk/
+           ├── Seapunk.dll
+           ├── Seapunk.pck
+           ├── mod_manifest.json
+           └── LICENSE.txt
+   ```
+4. 启动《杀戮尖塔 2》，在模组列表中确认启用 **Seapunk / 海洋混混** 即可开始游玩。
+
+### Installation (English)
+1. Download the latest `Seapunk_Release.zip` from [**Releases**](https://github.com/fastbit-ljb/SlayTheSpire2-Seapunk/releases/latest).
+2. Make sure **STS2-RitsuLib (>= 0.6.22)** is installed in your `mods` directory.
+3. Extract `Seapunk_Release.zip` and place the **`Seapunk`** folder inside `<Slay the Spire 2>/mods/` so that `Seapunk.dll`, `Seapunk.pck`, `mod_manifest.json`, and `LICENSE.txt` sit directly inside `mods/Seapunk/`.
+4. Launch *Slay the Spire 2* and enable **Seapunk / 海洋混混** in the mod list.
+
+---
+
+## 📊 角色与内容总览 / Overview
+
+| 项目 / Feature | 详情 / Details |
+| :--- | :--- |
+| **角色 / Character** | **海洋混混 / The Seapunk** — 初始生命 `76` HP · 初始能量 `3` <img src="./assets/icons/energy_orb.png" width="16" align="absmiddle" /> · 初始遗物 **海藻腮囊 / Algae Sac** <img src="./assets/icons/algae_sac.png" width="18" align="absmiddle" /> |
+| **专属卡池 / Card Pool** | **104 张卡牌 / 104 Cards**（4 基础 Basic · 1 衍生海藻 Token · 24 普通 Common · 41 罕见 Uncommon · 27 稀有 Rare · 2 先古 Ancient · 5 多人专属 Multiplayer） |
+| **专属遗物 / Relics** | **9 件 / 9 Relics**（海藻腮囊、深渊腮囊、二手打气筒、贝壳护腕、生锈鱼钩、码头铁靴、深海王冠、活藻礁石、黑心账本） |
+| **专属药水 / Potions** | **3 瓶 / 3 Potions**（汽水瓶 / Soda Bottle、催泪海泡 / Tear Bubble、赖账酒 / Welch Wine） |
+| **自定义状态 / Powers** | **35 种**自定义状态与能力（Custom Powers & Debuffs） |
+| **视听与本地化 / Presentation & Loc** | 完整 **简体中文 & English** 双语支持 · 专属角色立绘/卡框/能量球 · 原创程序化战斗特效与音效 |
+
+---
+
+## ⚓ 核心机制 / Core Mechanics
+
+<table>
+<thead>
+<tr>
+  <th align="center" width="72">图标</th>
+  <th align="left" width="165">机制 / Mechanic</th>
+  <th align="left">中文说明 / Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td align="center"><img src="./assets/icons/bubble.png" width="46" alt="Bubble" /><br><img src="./assets/icons/pop.png" width="38" alt="Pop" /></td>
+  <td><b>气泡 &amp; 爆泡</b><br><sub>Bubble &amp; Pop</sub></td>
+  <td>
+    <b>气泡</b>是可跨回合保留的防御与资源燃料：受到未格挡的生命伤害后会自动清空全部气泡并每层提供 1 点应急格挡（被动爆泡）。通过<b>爆泡</b>牌可主动引爆全部气泡，每层获得 1 点基础格挡并触发额外伤害、过牌、回能、中毒或返泡联动。<br>
+    <sub><i>Persistent resource that cushions unblocked HP loss (Passive Pop) or can be detonated via <b>Pop</b> cards for Block, damage, draw, energy, Poison, and refund synergies.</i></sub>
+  </td>
+</tr>
+<tr>
+  <td align="center"><img src="./assets/icons/encase.png" width="46" alt="Encase" /></td>
+  <td><b>裹泡</b><br><sub>Encase</sub></td>
+  <td>
+    敌人身上的水压减益：每 3 层降低敌人 1 点攻击伤害（向上取整）；敌方回合初首次爆炸、行动前按层数连续侵蚀（可受中毒加成）、回合末二次爆炸，击杀目标时向其他敌人连锁扩散并反哺气泡与激怒。<br>
+    <sub><i>Enemy debuff that reduces incoming attack damage, triggers start-of-turn &amp; end-of-turn explosions plus multi-tick erosion (scaling with Poison), and chains to other enemies on kill.</i></sub>
+  </td>
+</tr>
+<tr>
+  <td align="center"><img src="./assets/icons/fury.png" width="46" alt="Fury" /></td>
+  <td><b>激怒</b><br><sub>Fury</sub></td>
+  <td>
+    手动打出攻击牌时消耗 1 层，使该次攻击段数 +1（搭配特定能力可改为伤害翻倍并无视格挡）；每回合首次通过暗流自动触发的攻击还能免费白嫖激怒加成。<br>
+    <sub><i>Consumed when manually playing an Attack to add +1 hit (or double unblocked damage with key Powers); the first Undercurrent auto-attack each turn benefits without spending Fury.</i></sub>
+  </td>
+</tr>
+<tr>
+  <td align="center"><img src="./assets/icons/undercurrent.png" width="46" alt="Undercurrent" /><br><img src="./assets/icons/seaweed.png" width="38" alt="Seaweed" /></td>
+  <td><b>暗流 &amp; 涌流</b><br><sub>Undercurrent &amp; Surged</sub></td>
+  <td>
+    抽到自带<b>暗流</b>的牌时自动免费打出 1 次并返回手牌；随后若手动花费用再次打出，会追加随机追击伤害、洗回抽牌堆并进入<b>涌流</b>状态——下次抽到自动连发 2 次！衍生牌<b>海藻</b>抽到即自动垫盾过牌并计入暗流触发。<br>
+    <sub><i>Automatically plays for free when drawn and returns to hand; manually playing it fires a follow-up strike, shuffles it back into the draw pile, and primes <b>Surged</b> so its next draw triggers twice.</i></sub>
+  </td>
+</tr>
+<tr>
+  <td align="center"><img src="./assets/icons/usury.png" width="46" alt="Usury" /></td>
+  <td><b>高利贷 &amp; 赊账</b><br><sub>Usury &amp; Overdraft</sub></td>
+  <td>
+    带<b>赊账</b>的牌即使能量不足也可硬拍，缺少的费用转化为<b>高利贷</b>（上限 6 层，超额部分每缺 1 费失去 2 点生命）；回合初自动还债并触发<b>以债养债</b>检索高利贷体系牌回手，配合主动还债与 X 费债息大招形成独立循环。<br>
+    <sub><i><b>Overdraft</b> cards can be played without enough Energy by accruing <b>Usury</b> (up to 6; overflow costs 2 HP per Energy). Repaying Usury pulls Usury-archetype cards into hand and powers X-cost payoffs.</i></sub>
+  </td>
+</tr>
+</tbody>
+</table>
+
+---
+
+## 🃏 部分卡牌预览 / Card Previews (V24.3)
+
+<table>
+<tbody>
+<tr>
+  <td align="center" width="25%"><img src="./assets/cards/R5.png" width="200" alt="可回收垃圾？ / Recyclable Trash?" /><br><b>可回收垃圾？</b><br><sub>裹泡循环核心 / Encase Engine</sub></td>
+  <td align="center" width="25%"><img src="./assets/cards/R6.png" width="200" alt="现在，我生气了！ / Now I'm Mad!" /><br><b>现在，我生气了！</b><br><sub>激怒体系核心 / Fury Engine</sub></td>
+  <td align="center" width="25%"><img src="./assets/cards/C23.png" width="200" alt="踏浪步 / Wave Step" /><br><b>踏浪步</b><br><sub>暗流防御联动 / Undercurrent Defense</sub></td>
+  <td align="center" width="25%"><img src="./assets/cards/R26.png" width="200" alt="汪洋大吐息 / Ocean Exhale" /><br><b>汪洋大吐息</b><br><sub>高利贷 X 费终结 / Usury X-Cost Finisher</sub></td>
+</tr>
+</tbody>
+</table>
+
+---
+
+## 📋 更新记录 / Changelog
+
+### `v0.1.0` (V24.3)
+- 完整实装 **海洋混混 / The Seapunk** 角色、104 张卡牌、9 件遗物、3 瓶药水、35 种状态/能力及中英双语本地化。
+- **V24.3 平衡与体验修订**：
+  - 修复《撒酒疯》在 0 激怒时未结算主动偿还高利贷的问题；
+  - 平衡暗流与高利贷体系格挡上下限，为《踏浪步》增加实时动态格挡预览，将《老赖意识》优化为单次格挡结算；
+  - 全面规范中英文官方尖塔风格词条与核心机制说明框。
+
+---
+
+## ⚖️ 版权与使用声明 / License & Notice
+
+- **Author / 作者**: 鸡块 (`Chicken Nugget`)
+- **License**: **All Rights Reserved** — 详见 [LICENSE.txt](./LICENSE.txt)。
+- 本模组仅供《杀戮尖塔 2》个人游玩使用，**不开源**。未经作者书面许可，禁止对 `Seapunk.dll` 进行反编译/逆向，禁止解包或复用 `Seapunk.pck` 中的美术、特效、音效与本地化资源，禁止二次打包分发，也禁止借助 AI 工具逆向、提取或复刻本模组的实现代码与资产技法。
+- *Slay the Spire 2* and its original IP belong to **Mega Crit**. This is an unofficial, non-commercial fan mod created in accordance with the [Mega Crit Fan Content Policy](https://megacrit.com/content-policy/).
