@@ -131,15 +131,19 @@
 
 ---
 
-## 🃏 部分卡牌预览 / Card Previews (V24.4)
+## 🃏 部分卡牌预览 / Card Previews (V25)
 
 <table>
 <tbody>
 <tr>
-  <td align="center" width="25%"><img src="./assets/cards/R5.png" width="200" alt="可回收垃圾？ / Recyclable Trash?" /><br><b>可回收垃圾？</b><br><sub>裹泡循环核心 / Encase Engine</sub></td>
-  <td align="center" width="25%"><img src="./assets/cards/R6.png" width="200" alt="现在，我生气了！ / Now I'm Mad!" /><br><b>现在，我生气了！</b><br><sub>激怒体系核心 / Fury Engine</sub></td>
-  <td align="center" width="25%"><img src="./assets/cards/C23.png" width="200" alt="踏浪步 / Wave Step" /><br><b>踏浪步</b><br><sub>暗流防御联动 / Undercurrent Defense</sub></td>
-  <td align="center" width="25%"><img src="./assets/cards/U42.png" width="200" alt="翻账本 / Flip the Ledger" /><br><b>翻账本</b><br><sub>高利贷定向检索 / Usury Tutor</sub></td>
+  <td align="center" width="33%"><img src="./assets/cards/C13.png" width="215" alt="别打我了，我错了 / Mercy, Please!" /><br><b>别打我了，我错了</b><br><sub>Mercy, Please! · 赊账厚盾 / Overdraft Shield</sub></td>
+  <td align="center" width="33%"><img src="./assets/cards/U2.png" width="215" alt="社团残党 / Gang Remnant" /><br><b>社团残党</b><br><sub>Gang Remnant · 爆泡返泡 / Bubble Refund</sub></td>
+  <td align="center" width="33%"><img src="./assets/cards/C17.png" width="215" alt="试探 / Probe" /><br><b>试探</b><br><sub>Probe · 暗流裹泡 / Undercurrent Encase</sub></td>
+</tr>
+<tr>
+  <td align="center" width="33%"><img src="./assets/cards/U4.png" width="215" alt="戳到痛处 / Hit Where It Hurts" /><br><b>戳到痛处</b><br><sub>Hit Where It Hurts · 裹泡针扎 / Encase Burst</sub></td>
+  <td align="center" width="33%"><img src="./assets/cards/C19.png" width="215" alt="急用钱 / Need Cash Now" /><br><b>急用钱</b><br><sub>Need Cash Now · 高利贷融资 / Usury Ramp</sub></td>
+  <td align="center" width="33%"><img src="./assets/cards/U32.png" width="215" alt="有气无力 / Drained &amp; Weak" /><br><b>有气无力</b><br><sub>Drained &amp; Weak · 群毒控场 / AoE Poison &amp; Weak</sub></td>
 </tr>
 </tbody>
 </table>
@@ -147,6 +151,23 @@
 ---
 
 ## 📋 更新记录 / Changelog
+
+### `v0.2.0` (V25)
+- **暗流 / 涌流格挡健康收敛（保留涌流双发机制，三发总盾落回 15~24 合理区间）**：
+  - **`踏浪步` / Wave-Step**：`3(5)` 格挡 + 本回合每触发 1 次暗流额外 `+1` 格挡（上限 `3` 次），涌流三发约 `15~18 / 21~24` 格挡；
+  - **`蓄势` / Build Momentum**：`4(5)` 格挡，手动或涌流额外 `+2(3)` 格挡，涌流三发 `18(24)` 格挡；
+  - **`毒水吐沫` / Toxic Spit**：`3(4)` 格挡 + 全敌 `2(3)` 中毒；
+  - **`观海` / Sea Watch**：升格稀有（金卡），每次暗流随机打 `4(6)` 伤并获 `3(4)` 格挡（格挡每回合最多触发 `4` 次）。
+- **稀有度错位精准对调（5 升 5 降，维持单人池 `24` 白 / `42` 蓝 / `27` 金精确配比）**：
+  - 升格：**`急用钱`**（白 → 蓝）、**`隐忍` / `可回收垃圾？` / `死猪不怕开水烫` / `观海`**（蓝 → 金）；
+  - 下放：**`敲闷棍`**（蓝 → 白，微调至 `7(10)` 伤 + `2(3)` 气泡 + `1(2)` 虚弱）、**`垃圾大扫除` / `街斗` / `猛踹！` / `深海之下`**（金 → 蓝，其中 `深海之下` 改为升级减费 `2(1)` 且保底 `12(14)` 气泡）。
+- **5 张弱势金卡抢救 & 2 张过强蓝卡微调**：
+  - **`潮汐` / High Tide**：降至 `2(1)` 费并新增「你的裹泡额外持续 `1` 回合（回合末爆炸后层数减半）」（当回合已挂裹泡同步延寿），不再绑死《麻烦事缠身》；
+  - **`海怪！` / Sea Monster!**：新增全敌保底 `4(6)` 层裹泡，有气泡时再清空全部气泡追加等量全体裹泡，升级减费 `2(1)`，0 气泡不再卡手；
+  - **`暗港扛把子` / Harbor Boss**：降至 `1` 费；
+  - **`永不泄气` / Never Deflate**：基础降至 `1` 费，升级获得【固有】；
+  - **`发疯` / Go Berserk**：新增无视敌人格挡，升级力量上限提至 `6` 点；
+  - **`咬牙切齿` / Grit Your Teeth**：补回【消耗】，升级改为 `3` 激怒并抽 `3` 张牌；**`赌气` / Out of Spite** 条件回能微调为 `1(2)` 点。
 
 ### `v0.1.1` (V24.4)
 - **修复抽牌堆/弃牌堆角标不同步 Bug**：修复往牌堆生成《海藻》后未触发飞牌预览导致牌堆角落数字角标偏少（例如抽牌堆实际 5 张、角标显示 3 张）的问题。
