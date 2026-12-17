@@ -122,8 +122,8 @@
   <td align="center"><img src="./assets/icons/usury.png" width="46" alt="Usury" /></td>
   <td><b>高利贷 &amp; 赊账</b><br><sub>Usury &amp; Overdraft</sub></td>
   <td>
-    带<b>赊账</b>的牌即使能量不足也可硬拍，缺少的费用转化为<b>高利贷</b>（上限 6 层，超额部分每缺 1 费失去 2 点生命）；回合初自动还债并触发<b>以债养债</b>检索高利贷体系牌回手，配合主动还债与 X 费债息大招形成独立循环。<br>
-    <sub><i><b>Overdraft</b> cards can be played without enough Energy by accruing <b>Usury</b> (up to 6; overflow costs 2 HP per Energy). Repaying Usury pulls Usury-archetype cards into hand and powers X-cost payoffs.</i></sub>
+    带<b>赊账</b>的牌即使能量不足也可硬拍，缺少的费用转化为<b>高利贷</b>（上限 6 层，超额部分每缺 1 费失去 2 点生命）；每回合首次偿还高利贷（无论回合初自动还债还是卡牌主动还债）与累计还满 3 层时均触发<b>以债养债</b>检索高利贷体系牌回手（每回合上限 2 次），配合主动还债与 X 费债息大招形成独立循环。<br>
+    <sub><i><b>Overdraft</b> cards can be played without enough Energy by accruing <b>Usury</b> (up to 6; overflow costs 2 HP per Energy). Repaying Usury (automatically or via cards) pulls Usury-archetype cards into hand (first repay + at 3 total repaid, up to 2/turn) and powers X-cost payoffs.</i></sub>
   </td>
 </tr>
 </tbody>
@@ -151,6 +151,14 @@
 ---
 
 ## 📋 更新记录 / Changelog
+
+### `v0.2.2` (V25.2)
+- **高利贷【以债养债】统一主动与自动还债检索**：
+  - 移除“仅限回合初自动还债才触发第 1 次拉牌”的限制——现在无论**回合初自动偿还**还是**卡牌主动偿还**，本回合首次偿还即从抽/弃牌堆拉第 `1` 张高利贷体系牌入手，本回合累计偿还满 `3` 层再拉第 `2` 张（一次性还满 ≥ 3 层会完整连拉 2 张，每回合总上限仍为 `2` 次防无限）。
+- **新增「毒水裹泡」三层视觉特效（Toxic Encase VFX）**：
+  - **层 1 · 渐进染毒变色**：敌人同时拥有【裹泡】与【中毒】时，水球底层水体、水膜、水压环、焦散光纹与上升微气泡随中毒层数平滑过渡至荧光酸液绿并加速翻涌（无论毒来自本家牌、药水还是多人队友均可无缝生效）；
+  - **层 2 · 球内毒雾漩涡**：在透明水膜内部新增程序化正反双层旋涌毒雾，凸显“水泡内封有毒液”的立体感且不遮挡怪物与 UI；
+  - **层 3 · 侵蚀跳伤与毒爆反馈**：补齐裹泡中间侵蚀连跳的实时收缩抽搐 + 酸绿闪光/微溅反馈，带毒裹泡首尾爆转为荧光酸绿（带毒斩杀多米诺连锁升级为紫绿双色毒爆 + 扩散毒雾）。
 
 ### `v0.2.1` (V25.1)
 - **暗流防牌「前轻后重 / 手打权重拆分」（根治 0 费涌流白嫖过盾）**：
