@@ -122,8 +122,8 @@
   <td align="center"><img src="./assets/icons/usury.png" width="46" alt="Usury" /></td>
   <td><b>高利贷 &amp; 赊账</b><br><sub>Usury &amp; Overdraft</sub></td>
   <td>
-    带<b>赊账</b>的牌即使能量不足也可硬拍，缺少的费用转化为<b>高利贷</b>（上限 6 层，超额部分每缺 1 费失去 2 点生命）；每回合首次偿还高利贷（无论回合初自动还债还是卡牌主动还债）与累计还满 3 层时均触发<b>以债养债</b>检索高利贷体系牌回手（每回合上限 2 次），配合主动还债与 X 费债息大招形成独立循环。<br>
-    <sub><i><b>Overdraft</b> cards can be played without enough Energy by accruing <b>Usury</b> (up to 6; overflow costs 2 HP per Energy). Repaying Usury (automatically or via cards) pulls Usury-archetype cards into hand (first repay + at 3 total repaid, up to 2/turn) and powers X-cost payoffs.</i></sub>
+    带<b>赊账</b>的牌即使能量不足也可硬拍，缺少的费用转化为<b>高利贷</b>（上限 6 层，超额部分每缺 1 费失去 2 点生命）；每次<b>偿还</b>高利贷（无论回合初自动还债还是卡牌主动还债）均从抽牌堆或弃牌堆合并随机取 1 张高利贷体系牌加入手牌（每回合至多 3 次），配合主动还债与 X 费债息大招形成独立循环。<br>
+    <sub><i><b>Overdraft</b> cards can be played without enough Energy by accruing <b>Usury</b> (up to 6; overflow costs 2 HP per Energy). Each time you <b>Repay</b> Usury (automatically or via cards), add 1 Usury card from your Draw or Discard Pile into your Hand (up to 3 times per turn).</i></sub>
   </td>
 </tr>
 </tbody>
@@ -151,6 +151,20 @@
 ---
 
 ## 📋 更新记录 / Changelog
+
+### `v0.2.6` (V25.6)
+- **高利贷【偿还】机制统一 & 牌堆合并检索**：
+  - 每次偿还高利贷（回合初自动偿还或卡牌主动偿还）均从抽牌堆与弃牌堆合并池中取 `1` 张高利贷牌加入手牌（单边有牌必取该边，两边均有则合并均匀随机抽取，每回合至多 `3` 次）。
+- **激怒 / 暗流终端平衡与稀有度对调（维持单人池 `24` 白 / `42` 蓝 / `27` 金）**：
+  - **`旋风连环踢`（稀有 → 罕见）↔ `怒极反笑`（罕见 → 稀有）**：降低激怒核心终结技抓位门槛，规则改写型能力归入稀有位；
+  - **`发疯` 金卡重做强化**：`1` 费【保留】【消耗】全敌无视格挡 `4(5)×4` 段，每造成 `1` 次伤害获 `1` 点力量（单次至多 `8(10)` 点）并额外获得 `2` 层【激怒】；
+  - **`旋风小霸王`**：每触发 `3` 次暗流额外攻击 `1` 次（原 `2` 次，步长变量化）；
+  - **`解压训练`**：新增单次上限（至多抽 `10` 张牌、获得 `10` 点能量）；
+  - **`怒发冲冠`**：改为触发【激怒】后（兼容《现在，我生气了！》免耗首击）再耗 `1` 层【激怒】额外攻击 `2` 次。
+- **动态【涌流】牌面标签 & 4 个新独立关键字**：
+  - 手动打出暗流牌进入【涌流】时在战斗中实时挂载金色「涌流。」牌面标签，触发后自动移除；
+  - 新增 **【侵蚀】【连锁】【偿还】【追击】** 4 个独立关键字悬浮说明框，同步精简重构全套 8 个关键字、35 个能力、105 张卡牌与遗物的中英双语描述；
+  - 全库硬编码上限变量化（`护短`/`观海`/`踏浪步`/`潮汐`/`旋风小霸王`/`解压训练`），全面统一原版 STS2 牌堆动词规范（放入抽牌堆 / 放到抽牌堆顶部 / 加入抽牌堆 / 返回手牌），消除“透支”“洗入”等口语化或不统一表述。
 
 ### `v0.2.5` (V25.5)
 - **「毒水裹泡」升级为 60fps GPU 液气分层着色器（Bottom Flowing Venom Liquid + Upper Rising Toxic Gas）**：
