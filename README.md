@@ -98,8 +98,8 @@
   <td align="center"><img src="./assets/icons/encase.png" width="46" alt="Encase" /></td>
   <td><b>裹泡</b><br><sub>Encase</sub></td>
   <td>
-    敌人身上的水压减益：每 3 层降低敌人 1 点攻击伤害（向上取整）；敌方回合初首次爆炸、行动前按层数连续侵蚀（可受中毒加成）、回合末二次爆炸，击杀目标时向其他敌人连锁扩散并反哺气泡与激怒。<br>
-    <sub><i>Enemy debuff that reduces incoming attack damage, triggers start-of-turn &amp; end-of-turn explosions plus multi-tick erosion (scaling with Poison), and chains to other enemies on kill.</i></sub>
+    敌人身上的水压减益：存在期间每 3 层降低敌人 1 点攻击伤害（向上取整）；敌方回合初首次爆炸、行动前按层数连续侵蚀（可受中毒加成）、回合末二次爆炸，并配有原版风格青色血条预期掉血预览；击杀目标时向其他敌人连锁扩散并反哺气泡与激怒。<br>
+    <sub><i>Enemy debuff that reduces incoming attack damage while active, triggers start-of-turn &amp; end-of-turn explosions plus multi-tick erosion (scaling with Poison) with native-style cyan HP-bar damage preview, and chains to other enemies on kill.</i></sub>
   </td>
 </tr>
 <tr>
@@ -122,8 +122,8 @@
   <td align="center"><img src="./assets/icons/usury.png" width="46" alt="Usury" /></td>
   <td><b>高利贷 &amp; 赊账</b><br><sub>Usury &amp; Overdraft</sub></td>
   <td>
-    带<b>赊账</b>的牌即使能量不足也可硬拍，缺少的费用转化为<b>高利贷</b>（上限 6 层，超额部分每缺 1 费失去 2 点生命）；每次<b>偿还</b>高利贷（无论回合初自动还债还是卡牌主动还债）均从抽牌堆或弃牌堆合并随机取 1 张高利贷体系牌加入手牌（每回合至多 2 次），配合主动还债与 X 费债息大招形成独立循环。<br>
-    <sub><i><b>Overdraft</b> cards can be played without enough Energy by accruing <b>Usury</b> (up to 6; overflow costs 2 HP per Energy). Each time you <b>Repay</b> Usury (automatically or via cards), add 1 Usury card from your Draw or Discard Pile into your Hand (up to 2 times per turn).</i></sub>
+    带<b>赊账</b>的牌即使能量不足也可硬拍，缺少的费用转化为<b>高利贷</b>；全来源高利贷统一上限 6 层（持有《深海中的不明生物》提高至 9 层，超额每 1 层改为失去 2 点生命）；每次<b>偿还</b>高利贷（无论回合初自动还债还是卡牌主动还债）均从抽牌堆或弃牌堆合并随机取 1 张高利贷体系牌加入手牌（每回合至多 2 次），配合主动还债与 X 费债息大招形成独立循环。<br>
+    <sub><i><b>Overdraft</b> cards can be played without enough Energy by accruing <b>Usury</b>. All sources of Usury share a unified 6-stack cap (9 with Abyssal Unknown; excess stacks cost 2 HP each). Each time you <b>Repay</b> Usury (automatically or via cards), add 1 Usury card from your Draw or Discard Pile into your Hand (up to 2 times per turn).</i></sub>
   </td>
 </tr>
 </tbody>
@@ -151,6 +151,19 @@
 ---
 
 ## 📋 更新记录 / Changelog
+
+### `v0.2.9` (V25.9)
+- **新增【裹泡】原版风格血条预期掉血预览 & 统一先毒后裹泡结算顺序**：
+  - 在敌方血条上新增与原版中毒绿条无缝衔接的**青色【裹泡】预期掉血条**，精确计算本轮敌方回合的 **中毒 + 裹泡首爆 + 侵蚀连跳 + 裹泡尾爆**（完整纳入《这饭有毒！》《生锈鱼钩》《连环爆裂》《毒性入侵》及敌方《硬壳》《难杀》《无实体》《滑溜》《缓冲》《人工制品》等机制）；合算达到斩杀时血量数字自动亮青色（单毒已斩杀仍维持原版亮绿，同步兼容【厄运】预览与扣血过渡条对齐）；
+  - 将【裹泡】敌方回合初结算统一调度至所有敌方状态（含原版【中毒】）之后执行，消除“先挂裹泡再挂毒”与“先挂毒再挂裹泡”导致的顺序差异与 Boss 中毒预览漂移；同时在【裹泡】说明中明确减伤在裹泡存在期间持续生效。
+- **篝火休息角色骨骼动画大幅增强**：
+  - 加快并放大海草小霸王在篝火旁坐姿的呼吸挤压起伏、身体摇摆与 8 根头顶触手的波浪摆动及伸缩弹性（底部稳固锚定木头接触面，配合阴影随呼吸同步微动），篝火休息画面动作更鲜活明显。
+- **暗流防端 / 纯自动炮台 / 裹泡纯爆与针扎 / 高利贷统一上限平衡调整**：
+  - **`踏浪步` / Wave-Step**：基础格挡恢复 **`2(3)`**（手动按本回合暗流触发额外 `+2(3)`，上限 `3` 次）；
+  - **`蓄势` / Build Momentum**：基础格挡抬至 **`2(3)`**、手动打出额外 **`+5(6)`** 格挡（保留涌流首次结算回 `1` 能量），恢复纯暗流防御终端定位；
+  - **`观海` / Sea Watch**：每次暗流随机伤害由 `3(5)` 抬至 **`5(7)`**（格挡维持 `2(3)` 上限 `3` 次/回合，首触发 `1(2)` 气泡），提升纯自动炮台流与多人高血量下的存在感；
+  - **`潮汐` / High Tide & `清场` / Clear the Floor**：`潮汐+` 在降至 `1` 费的基础上额外将回合初全体裹泡引爆次数提至 **`2`** 次（独立追踪延寿回合数，不误叠多回合）；`清场` 基础伤害由 `5(7)` 抬至 **`6(8)`**，小幅补强纯裹泡连爆与针扎后期收官；
+  - **全来源【高利贷】统一 `6(9)` 层上限**：`急用钱`、`赌气`、`借花献佛` 与【赊账】透支、`利滚利` 统一受同一上限约束（默认 `6` 层，持有《深海中的不明生物》提高至 `9` 层，超出上限每 `1` 层改为失去 `2` 点生命），同步更新中英双语状态与卡牌描述。
 
 ### `v0.2.8` (V25.8)
 - **全部 7 张可收集【暗流】牌完成自动/手动分化，新增【涌流】专属触发奖励**：
