@@ -49,7 +49,7 @@
        └── Seapunk/
            ├── Seapunk.dll
            ├── Seapunk.pck
-           ├── mod_manifest.json
+           ├── Seapunk.json
            └── LICENSE.txt
    ```
 4. 启动《杀戮尖塔 2》，在模组列表中确认启用 **Seapunk / 海洋混混** 即可开始游玩。
@@ -57,7 +57,7 @@
 ### Installation (English)
 1. Download the latest `Seapunk_Release.zip` from [**Releases**](https://github.com/fastbit-ljb/SlayTheSpire2-Seapunk/releases/latest).
 2. Make sure **STS2-RitsuLib (>= 0.6.22)** is installed in your `mods` directory.
-3. Extract `Seapunk_Release.zip` and place the **`Seapunk`** folder inside `<Slay the Spire 2>/mods/` so that `Seapunk.dll`, `Seapunk.pck`, `mod_manifest.json`, and `LICENSE.txt` sit directly inside `mods/Seapunk/`.
+3. Extract `Seapunk_Release.zip` and place the **`Seapunk`** folder inside `<Slay the Spire 2>/mods/` so that `Seapunk.dll`, `Seapunk.pck`, `Seapunk.json`, and `LICENSE.txt` sit directly inside `mods/Seapunk/`.
 4. Launch *Slay the Spire 2* and enable **Seapunk / 海洋混混** in the mod list.
 
 ---
@@ -152,6 +152,12 @@
 
 ## 📋 更新记录 / Changelog
 
+### `v0.2.12` (V25.12)
+- **新增「恶趣味」暂停菜单按钮显示开关**：在 RitsuLib 模组设置 →「海洋混混」→「暂停菜单」中可关闭“恶趣味”按钮（默认开启，下次打开暂停菜单生效）。
+- **按钮外观跟随 UI 主题**：该按钮现在会复制暂停菜单中原版按钮的贴图与着色参数，使用 UI 主题模组时不再显示原版配色。
+
+### `v0.2.11`
+- 多版本适配发布（STS2 v0.111.0+ 稳定版与测试版）；发行包内清单文件改为 `Seapunk.json`。
 ### `v0.2.10` (V25.10)
 - **被动【爆泡】应急格挡保护（每轮至多 1 层【残影】）**：
   - 触发被动【爆泡】清空气泡并获得应急格挡时，同步获得 `1` 层原版【残影】（每轮至多触发 `1` 次、且已有【残影】时不叠加），使剩余应急格挡保留至你的下一回合开始，解决面对单段重击敌人时被动爆泡格挡立刻消失白爆的问题；同步补齐【气泡】状态悬停提示中的【残影】说明。
