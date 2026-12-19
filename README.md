@@ -90,8 +90,8 @@
   <td align="center"><img src="./assets/icons/bubble.png" width="46" alt="Bubble" /><br><img src="./assets/icons/pop.png" width="38" alt="Pop" /></td>
   <td><b>气泡 &amp; 爆泡</b><br><sub>Bubble &amp; Pop</sub></td>
   <td>
-    <b>气泡</b>是可跨回合保留的防御与资源燃料：受到未格挡的生命伤害后会自动清空全部气泡并每层提供 1 点应急格挡（被动爆泡）。通过<b>爆泡</b>牌可主动引爆全部气泡，每层获得 1 点基础格挡并触发额外伤害、过牌、回能、中毒或返泡联动。<br>
-    <sub><i>Persistent resource that cushions unblocked HP loss (Passive Pop) or can be detonated via <b>Pop</b> cards for Block, damage, draw, energy, Poison, and refund synergies.</i></sub>
+    <b>气泡</b>是可跨回合保留的防御与资源燃料：受到未格挡的生命伤害后会自动清空全部气泡并每层提供 1 点应急格挡，同时获得 1 层<b>残影</b>保留剩余格挡至下回合初（每轮至多 1 次）。通过<b>爆泡</b>牌可主动引爆全部气泡，每层获得 1 点基础格挡并触发额外伤害、过牌、回能、中毒或返泡联动。<br>
+    <sub><i>Persistent resource that cushions unblocked HP loss (Passive Pop, also granting 1 <b>Blur</b> once per round to retain leftover Block) or can be detonated via <b>Pop</b> cards for Block, damage, draw, energy, Poison, and refund synergies.</i></sub>
   </td>
 </tr>
 <tr>
@@ -151,6 +151,15 @@
 ---
 
 ## 📋 更新记录 / Changelog
+
+### `v0.2.10` (V25.10)
+- **被动【爆泡】应急格挡保护（每轮至多 1 层【残影】）**：
+  - 触发被动【爆泡】清空气泡并获得应急格挡时，同步获得 `1` 层原版【残影】（每轮至多触发 `1` 次、且已有【残影】时不叠加），使剩余应急格挡保留至你的下一回合开始，解决面对单段重击敌人时被动爆泡格挡立刻消失白爆的问题；同步补齐【气泡】状态悬停提示中的【残影】说明。
+- **《发狠》重做为无消耗连打终端**：
+  - 移除【消耗】与回能，调整为 `1(0)` 费、失去 `5` 点生命、抽 `1` 张牌，本回合每打出一张牌对所有敌人造成 **`4(6)`** 点伤害——作为《观海》之外的第二张高频连打/暗流终端，同时杜绝 0 费回能死循环。
+- **【激怒】描述清晰化 & 篝火坐姿动画微调**：
+  - `旋风连环踢` 括号说明由“不触发自动消耗”改为**“不触发【激怒】默认效果”**，直观明确其不与《怒极反笑》叠加；
+  - 篝火休息坐姿动画收敛身体呼吸缩放与摇摆幅度（周期 `3.8s`，脚底稳固不晃），同时保留 8 根头顶触手的生动波浪摆动。
 
 ### `v0.2.9` (V25.9)
 - **新增【裹泡】原版风格血条预期掉血预览 & 统一先毒后裹泡结算顺序**：
